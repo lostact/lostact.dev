@@ -216,6 +216,22 @@
                 <h2>Contact Me</h2>
                 <div class="contact-card">
                     <p class="contact-message">Feel free to message me your ideas or questions.</p>
+                    <form id="anon-form" class="anon-form" novalidate>
+                        <h3 class="anon-title">Send an anonymous message</h3>
+                        <p class="anon-note">No name, no email. It goes straight to me.</p>
+                        <div class="form-group">
+                            <label for="anon-message">Your message</label>
+                            <textarea id="anon-message" name="message" maxlength="2000" required
+                                placeholder="Write anything — questions, ideas, or just say hi."></textarea>
+                        </div>
+                        <div class="hp-field" aria-hidden="true">
+                            <label for="anon-website">Website</label>
+                            <input id="anon-website" type="text" name="website" tabindex="-1" autocomplete="off">
+                        </div>
+                        <div id="anon-turnstile" class="anon-turnstile"></div>
+                        <button type="submit" class="btn primary anon-submit">Send anonymously</button>
+                        <p id="anon-status" class="anon-status" role="status" aria-live="polite"></p>
+                    </form>
                     <ul class="social-links">
                         <li><a href="mailto:lostact@gmail.com" aria-label="Email" class="social-btn">✉️ Email</a></li>
                         <li><a href="https://github.com/lostact" aria-label="GitHub" class="social-btn">💻 GitHub</a></li>
@@ -237,6 +253,7 @@
     </main>
 
 
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" defer></script>
     <script src="js/main.js"></script>
     <script src="js/seasons.js"></script>
     <script src="js/navigation.js"></script>

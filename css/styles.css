@@ -519,6 +519,101 @@ section h2 {
     font-size: 1.1rem;
 }
 
+/* Anonymous message form */
+.anon-form {
+    text-align: left;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.anon-title {
+    margin-bottom: 0.35rem;
+    font-size: 1.15rem;
+}
+
+.anon-note {
+    margin-bottom: 1.25rem;
+    font-size: 0.95rem;
+    opacity: 0.8;
+}
+
+.anon-form .form-group label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.anon-form .form-group textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 0.75rem;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--color-text-primary);
+    background-color: var(--color-bg-primary);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    resize: vertical;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.anon-form .form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+.anon-turnstile {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.anon-submit {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.anon-submit[disabled] {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.anon-status {
+    min-height: 1.5rem;
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.anon-status.success {
+    color: #1a7f37;
+}
+
+.anon-status.error {
+    color: #c0392b;
+}
+
+/* Honeypot: hidden from humans, visible to naive bots */
+.hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
 .social-links {
     list-style: none;
     max-width: 320px;
