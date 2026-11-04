@@ -478,9 +478,7 @@ section h2 {
     box-shadow: 0 4px 6px var(--color-shadow);
     position: relative;
     z-index: 10;
-    text-align: center;
-    max-width: 480px;
-    margin: 0 auto;
+    text-align: left;
 }
 
 #contact-form {
@@ -514,11 +512,6 @@ section h2 {
     resize: vertical;
 }
 
-.contact-message {
-    margin-bottom: 2rem;
-    font-size: 1.1rem;
-}
-
 /* Anonymous message form */
 .anon-form {
     text-align: left;
@@ -528,14 +521,8 @@ section h2 {
 }
 
 .anon-title {
-    margin-bottom: 0.35rem;
-    font-size: 1.15rem;
-}
-
-.anon-note {
     margin-bottom: 1.25rem;
-    font-size: 0.95rem;
-    opacity: 0.8;
+    font-size: 1.15rem;
 }
 
 .anon-form .form-group label {
@@ -616,11 +603,10 @@ section h2 {
 
 .social-links {
     list-style: none;
-    max-width: 320px;
-    margin: 2rem auto 0;
+    margin: 2rem 0 0;
     padding: 0;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 0.5rem;
 }
 
@@ -647,7 +633,7 @@ section h2 {
     background-color: var(--color-accent);
     color: white;
     border-color: var(--color-accent);
-    transform: translateX(6px);
+    transform: translateY(-2px);
     box-shadow: 0 4px 12px var(--color-shadow);
 }
 

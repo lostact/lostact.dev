@@ -53,9 +53,8 @@
         font-size: 1rem;
     }
 
-    .social-links a {
-        display: block;
-        margin: 0.5rem 0;
+    .social-links {
+        grid-template-columns: 1fr;
     }
     
     .timeline::before {
